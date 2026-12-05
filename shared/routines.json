@@ -1,0 +1,110 @@
+[
+  {
+    "id": "morning-reset",
+    "title": "Morning Reset",
+    "summary": "Four easy stations to wake the hips, the upper back, and the breath before the day starts.",
+    "rounds": 3,
+    "stations": [
+      {
+        "id": "hip-openers",
+        "name": "Hip openers",
+        "cue": "Slow circles. Keep the chest tall.",
+        "workSeconds": 40,
+        "restSeconds": 15
+      },
+      {
+        "id": "thoracic-reach",
+        "name": "Thoracic reach",
+        "cue": "Reach long, then rotate toward the ceiling.",
+        "workSeconds": 40,
+        "restSeconds": 15
+      },
+      {
+        "id": "squat-to-stand",
+        "name": "Squat to stand",
+        "cue": "Feet planted. Drive the floor away.",
+        "workSeconds": 40,
+        "restSeconds": 15
+      },
+      {
+        "id": "easy-breathing",
+        "name": "Easy breathing",
+        "cue": "Inhale through the nose, longer exhale.",
+        "workSeconds": 40,
+        "restSeconds": 20
+      }
+    ]
+  },
+  {
+    "id": "strength-circuit",
+    "title": "Strength Circuit",
+    "summary": "A four-station strength circuit. Drop the range of motion before you drop the position.",
+    "rounds": 4,
+    "stations": [
+      {
+        "id": "push-ups",
+        "name": "Push-ups",
+        "cue": "Straight line from head to heels. Drop the knees if the set falls apart.",
+        "workSeconds": 45,
+        "restSeconds": 20
+      },
+      {
+        "id": "doorway-row",
+        "name": "Doorway row",
+        "cue": "Lean back, pull the chest toward the hands, then reach.",
+        "workSeconds": 45,
+        "restSeconds": 20
+      },
+      {
+        "id": "reverse-lunge",
+        "name": "Reverse lunge",
+        "cue": "Short step. Keep the front heel heavy.",
+        "workSeconds": 45,
+        "restSeconds": 20
+      },
+      {
+        "id": "plank",
+        "name": "Plank",
+        "cue": "Ribs down, glutes tight, keep breathing.",
+        "workSeconds": 45,
+        "restSeconds": 20
+      }
+    ]
+  },
+  {
+    "id": "desk-break",
+    "title": "Desk Break",
+    "summary": "A short circuit you can do beside a desk. Stop any station that pinches.",
+    "rounds": 2,
+    "stations": [
+      {
+        "id": "neck-clock",
+        "name": "Neck clock",
+        "cue": "Draw a slow circle. Stop if you feel a pinch.",
+        "workSeconds": 30,
+        "restSeconds": 10
+      },
+      {
+        "id": "scapular-slides",
+        "name": "Scapular slides",
+        "cue": "Forearms on the wall. Slide up without shrugging.",
+        "workSeconds": 30,
+        "restSeconds": 10
+      },
+      {
+        "id": "calf-raise",
+        "name": "Calf raise",
+        "cue": "Pause at the top. Lower under control.",
+        "workSeconds": 30,
+        "restSeconds": 10
+      },
+      {
+        "id": "wrist-reset",
+        "name": "Wrist reset",
+        "cue": "Open the palms, then make gentle fists.",
+        "workSeconds": 30,
+        "restSeconds": 10
+      }
+    ]
+  }
+]
